@@ -20,3 +20,4 @@ Consistency beats intensity. 10 minutes a day: one concept, one snippet, one imp
 
 ## Notes
 - [Day 1 — Why daily commits](notes/day-01-why-daily-commits.md)
+- [Day 2 — Dependency Injection Lifetimes in ASP.NET Core](notes/day-02-dependency-injection-lifetimes.md)
